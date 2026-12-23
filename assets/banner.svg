@@ -7,7 +7,7 @@
 <text x="600" y="105" font-size="52" font-weight="800" fill="#ffffff">استوديو خصوصية وأمان HAR</text>
 <text x="600" y="158" font-size="34" font-weight="700" fill="#67e8f9">HAR Privacy &amp; Security Studio</text>
 <text x="600" y="208" font-size="22" fill="#c7d2fe">Trackers · Cookies · Security Headers · Secret Redaction — 100% Local</text>
-<text x="600" y="256" font-size="22" font-weight="700" fill="#ffffff">المبرمج مرتضى | Programmer Mortada</text></g>
+<text x="600" y="256" font-size="22" font-weight="700" fill="#ffffff">المطور مرتضى | Developer Mortada</text></g>
 <g><circle cx="120" cy="105" r="52" fill="url(#ball)"><animate attributeName="cy" values="105;92;105" dur="3s" repeatCount="indefinite"/></circle>
 <ellipse cx="102" cy="98" rx="10" ry="14" fill="#fff"/><ellipse cx="138" cy="98" rx="10" ry="14" fill="#fff"/>
 <circle cx="104" cy="100" r="5" fill="#111"/><circle cx="140" cy="100" r="5" fill="#111"/></g>
