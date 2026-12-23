@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>استوديو خصوصية وأمان HAR | HAR Privacy &amp; Security Studio — المبرمج مرتضى</title>
+<title>استوديو خصوصية وأمان HAR | HAR Privacy &amp; Security Studio — المطور مرتضى</title>
 <meta name="description" content="حلّل ملف HAR الحقيقي محلياً: متعقّبات، كوكيز، ترويسات أمان، أسرار مكشوفة، ونسخة منقّحة آمنة للمشاركة. Analyze a real HAR locally: trackers, cookies, security headers, exposed secrets, and a redacted copy safe to share.">
 <style>
 :root{--bg:#070b16;--bg2:#0d1428;--card:rgba(255,255,255,.055);--card2:rgba(255,255,255,.09);--line:rgba(255,255,255,.13);--txt:#eef2ff;--mut:#9fb0d0;--acc:#22d3ee;--acc2:#a78bfa;--red:#ef4444;--grn:#34d399;--amb:#fbbf24;--pnk:#f472b6;--r:18px}
@@ -119,7 +119,7 @@ footer{text-align:center;color:var(--mut);padding:22px 0 4px;line-height:1.9;fon
     <div class="logo" aria-hidden="true"><div class="eyes"><div class="eye"><i></i></div><div class="eye"><i></i></div></div></div>
     <div>
       <h1 data-i18n="title">استوديو خصوصية وأمان HAR</h1>
-      <div class="sub"><span data-i18n="subtitle">حلّل ملف HAR الحقيقي من متصفحك: متعقّبات، كوكيز، ترويسات أمان، أسرار مكشوفة — ثم نزّل نسخة منقّحة أكثر أماناً للمشاركة بعد مراجعتها. كل التحليل على جهازك، لا يُرفع شيء.</span><br><span class="credit">المبرمج مرتضى | Programmer Mortada</span> · 🛡️ <span data-i18n="field">أمن سيبراني دفاعي</span></div>
+      <div class="sub"><span data-i18n="subtitle">حلّل ملف HAR الحقيقي من متصفحك: متعقّبات، كوكيز، ترويسات أمان، أسرار مكشوفة — ثم نزّل نسخة منقّحة أكثر أماناً للمشاركة بعد مراجعتها. كل التحليل على جهازك، لا يُرفع شيء.</span><br><span class="credit">المطور مرتضى | Developer Mortada</span> · 🛡️ <span data-i18n="field">أمن سيبراني دفاعي</span></div>
     </div>
   </div>
   <button class="btn" id="langBtn" type="button">🌐 English</button>
@@ -216,7 +216,7 @@ footer{text-align:center;color:var(--mut);padding:22px 0 4px;line-height:1.9;fon
 </section>
 
 <section class="card"><h2>🧾 <span data-i18n="eventLog">سجل الأحداث</span></h2><div class="log" id="eventLog"></div></section>
-<footer>🔴 <b>صابونة AI</b> · <span data-i18n="foot">كل التحليل محلي على جهازك — ملف HAR لا يغادر متصفحك.</span><br><span class="credit">المبرمج مرتضى | Programmer Mortada</span></footer>
+<footer>🔴 <b>صابونة AI</b> · <span data-i18n="foot">كل التحليل محلي على جهازك — ملف HAR لا يغادر متصفحك.</span><br><span class="credit">المطور مرتضى | Developer Mortada</span></footer>
 </div>
 
 <button id="sabBtn" type="button" aria-label="Sabouna AI" aria-expanded="false" aria-controls="sabPanel"><span class="eyes"><span class="eye"><i></i></span><span class="eye"><i></i></span></span></button>
@@ -612,7 +612,7 @@ $("dlRedacted").addEventListener("click",()=>{if(!HAR){$("redMsg").textContent="
   $("redMsg").textContent=(lang==="ar"?`نُقّح ${total} موضعاً (ترويسات ${counts.headers}، كوكيز ${counts.cookies}، روابط ${counts.urlParams}، أجسام ${counts.bodyKeys}، JWT ${counts.jwt}). إعادة الفحص بالنمط نفسه: متبقٍ ${left}. راجع الملف قبل مشاركته رغم ذلك.`:`Redacted ${total} locations (headers ${counts.headers}, cookies ${counts.cookies}, URLs ${counts.urlParams}, bodies ${counts.bodyKeys}, JWT ${counts.jwt}). Rescan with same patterns: ${left} remaining. Still review before sharing.`);
   logEv(`redacted total=${total} remaining=${left}`)});
 $("dlReport").addEventListener("click",()=>{if(!A){$("redMsg").textContent="❌ "+t("noData");return}
-  const rep={tool:"HAR Privacy & Security Studio",by:"Programmer Mortada / المبرمج مرتضى",generatedAt:new Date().toISOString(),source:srcName?srcName.type:"",mainDomain:A.mainDomain,score:A.score,deductions:A.ded,requests:A.total,thirdParty:A.third.length,thirdPartyPct:pct(A.third.length,A.total),trackerDomains:A.trackerDomains.map(d=>({host:d.host,company:d.tracker.info[0],requests:d.count})),httpRequests:A.http.length,errors:A.errors.length,bytes:A.bytes,spanMs:A.span,status:A.statusBuckets,securityHeaders:A.secChecks.map(c=>({name:c[0],present:c[1]})),cookies:A.cookies,secretLocations:{headers:A.secrets.headers,cookies:A.secrets.cookies,urlParams:A.secrets.urlParams,bodyKeys:A.secrets.bodyKeys,jwt:A.secrets.jwt,names:Object.fromEntries(A.secrets.names)},domains:A.domains.map(d=>({host:d.host,requests:d.count,bytes:d.bytes,party:d.party,tracker:d.tracker?d.tracker.info[0]:null}))};
+  const rep={tool:"HAR Privacy & Security Studio",by:"Developer Mortada / المطور مرتضى",generatedAt:new Date().toISOString(),source:srcName?srcName.type:"",mainDomain:A.mainDomain,score:A.score,deductions:A.ded,requests:A.total,thirdParty:A.third.length,thirdPartyPct:pct(A.third.length,A.total),trackerDomains:A.trackerDomains.map(d=>({host:d.host,company:d.tracker.info[0],requests:d.count})),httpRequests:A.http.length,errors:A.errors.length,bytes:A.bytes,spanMs:A.span,status:A.statusBuckets,securityHeaders:A.secChecks.map(c=>({name:c[0],present:c[1]})),cookies:A.cookies,secretLocations:{headers:A.secrets.headers,cookies:A.secrets.cookies,urlParams:A.secrets.urlParams,bodyKeys:A.secrets.bodyKeys,jwt:A.secrets.jwt,names:Object.fromEntries(A.secrets.names)},domains:A.domains.map(d=>({host:d.host,requests:d.count,bytes:d.bytes,party:d.party,tracker:d.tracker?d.tracker.info[0]:null}))};
   download("har-privacy-report.json",JSON.stringify(rep,null,2),"application/json")});
 $("dlCsv").addEventListener("click",()=>{if(!A){$("redMsg").textContent="❌ "+t("noData");return}
   const q=v=>{let x=String(v);if(/^[=+\-@\t\r]/.test(x))x="'"+x;return '"'+x.replace(/"/g,'""')+'"'};
@@ -639,7 +639,7 @@ function renderSabChips(){$("sabChips").innerHTML=CHIPS[lang].map(c=>`<button ty
 function localAnswer(q){
   const s=q.toLowerCase(),ar=lang==="ar";
   const has=(...ws)=>ws.some(w=>s.includes(w));
-  if(has("ما هذا","شنو هذا","what is this project","about this project"))return ar?"أنا صابونة AI 🔴 وهذا استوديو خصوصية وأمان HAR من المبرمج مرتضى: يحلّل ملف HAR الحقيقي من متصفحك محلياً — متعقّبات معروفة، كوكيز وخصائصها، ترويسات أمان، HTTP غير مشفّر، ومواضع أسرار (أسماء فقط) — ثم ينزّل نسخة منقّحة REDACTED آمنة للمشاركة. ملفك لا يغادر جهازك.":"I am Sabouna AI 🔴 and this is the HAR Privacy & Security Studio by Programmer Mortada: it analyzes a real HAR locally — known trackers, cookies and their flags, security headers, plain HTTP, and secret locations (names only) — then downloads a REDACTED copy safe to share. Your file never leaves your device.";
+  if(has("ما هذا","شنو هذا","what is this project","about this project"))return ar?"أنا صابونة AI 🔴 وهذا استوديو خصوصية وأمان HAR من المطور مرتضى: يحلّل ملف HAR الحقيقي من متصفحك محلياً — متعقّبات معروفة، كوكيز وخصائصها، ترويسات أمان، HTTP غير مشفّر، ومواضع أسرار (أسماء فقط) — ثم ينزّل نسخة منقّحة REDACTED آمنة للمشاركة. ملفك لا يغادر جهازك.":"I am Sabouna AI 🔴 and this is the HAR Privacy & Security Studio by Developer Mortada: it analyzes a real HAR locally — known trackers, cookies and their flags, security headers, plain HTTP, and secret locations (names only) — then downloads a REDACTED copy safe to share. Your file never leaves your device.";
   if(has("درج","score","نتيج")){if(!A)return ar?"لا تحليل بعد — حمّل ملف HAR أو جرّب المثال الموسوم وسأشرح درجتك من بياناتك الحية.":"No analysis yet — load a HAR or try the labeled example and I will explain your score from live data.";
     const top=[...A.ded].sort((a,b)=>b.pts-a.pts).slice(0,3).map(d=>`${ar?d.ar:d.en} −${d.pts}`).join(" · ");
     return ar?`درجتك ${A.score}/100 على ${A.total} طلباً لـ${A.mainDomain}. أكبر الخصومات: ${top}. التفكيك الكامل بلوحة التحكم.`:`Your score is ${A.score}/100 over ${A.total} requests for ${A.mainDomain}. Biggest deductions: ${top}. Full breakdown is on the dashboard.`}
@@ -650,7 +650,7 @@ function localAnswer(q){
   if(has("كوكي","cookie")){if(!A)return ar?"حمّل HAR وسأحسب الكوكيز وخصائصها من بياناتك.":"Load a HAR and I will compute cookies and flags from your data.";
     return ar?`كوكيز مضبوطة: ${A.cookies.length}، بلا حماية كاملة: ${A.badCookies.length}، طرف ثالث: ${A.thirdCookies.length}، عمرها >400 يوم: ${A.longCookies.length}. التفاصيل بتبويب الكوكيز.`:`Cookies set: ${A.cookies.length}, missing full protections: ${A.badCookies.length}, third-party: ${A.thirdCookies.length}, living >400 days: ${A.longCookies.length}. Details in the Cookies tab.`}
   if(has("كيف أستخدم","كيف استخدم","شلون أستخدم","شلون استخدم","how to use","how do i use"))return ar?"DevTools ← Network ← Export HAR، اسحب الملف هنا، اقرأ لوحة التحكم والنتائج، وقبل المشاركة نزّل النسخة المنقّحة. الدليل الكامل بتبويب الدليل.":"DevTools → Network → Export HAR, drag it here, read the dashboard and findings, and download the redacted copy before sharing. Full steps in the Guide tab.";
-  if(has("من صنع","من طور","من طوّر","who made","who built","who created","who developed","مطور","من هو المبرمج"))return ar?"صنعني وطوّرني المبرمج مرتضى، وأنا صابونة AI 🔴.":"I was made and developed by Programmer Mortada, and I am Sabouna AI 🔴.";
+  if(has("من صنع","من طور","من طوّر","who made","who built","who created","who developed","مطور","من هو المبرمج"))return ar?"صنعني وطوّرني المطور مرتضى، وأنا صابونة AI 🔴.":"I was made and developed by Developer Mortada, and I am Sabouna AI 🔴.";
   if(has("اسمك","your name","من أنت","من انت","who are you","انت منو","إنت منو","منو انت"))return ar?"أنا صابونة AI 🔴.":"I am Sabouna AI 🔴.";
   if(has("بياناتي","بيانات","my data","ارفع","upload","خادم","server"))return ar?"بيانات HAR تبقى على جهازك: التحليل محلي بالكامل ولا يُرسل الملف لأي خادم. الأسئلة العامة فقط قد تُرسل لنقطة صابونة، دون أي بيانات من ملفك.":"Your HAR stays on your device: analysis is fully local and the file is never sent to a server. Only general questions may go to the Sabouna endpoint, with no data from your file.";
   if(has("كم طلب","عدد الطلبات","how many requests")){if(!A)return ar?"حمّل HAR أولاً.":"Load a HAR first.";

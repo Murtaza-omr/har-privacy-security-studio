@@ -11,7 +11,7 @@
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Try%20Now-red?style=for-the-badge)](https://murtaza-omr.github.io/har-privacy-security-studio/)
 [![Stars](https://img.shields.io/github/stars/Murtaza-omr/har-privacy-security-studio?style=for-the-badge&color=yellow)](https://github.com/Murtaza-omr/har-privacy-security-studio)
 
-**المبرمج مرتضى | Programmer Mortada** 🔴 صابونة AI
+**المطور مرتضى | Developer Mortada** 🔴 صابونة AI
 
 </div>
 
@@ -62,10 +62,10 @@ Privacy inspectors like Blacklight (US) and Webbkoll (Europe) are common there a
 
 ## 🔎 كلمات بحث | Keywords
 
-**English:** HAR analyzer, HAR redactor, privacy inspector, tracker detection, cookie audit, security headers, secret redaction, web privacy, cybersecurity, Arabic RTL, Sabouna AI, Programmer Mortada.
+**English:** HAR analyzer, HAR redactor, privacy inspector, tracker detection, cookie audit, security headers, secret redaction, web privacy, cybersecurity, Arabic RTL, Sabouna AI, Developer Mortada.
 
-**بالعربي:** تحليل HAR، تنقيح الأسرار، فحص الخصوصية، كشف المتعقبات، تدقيق الكوكيز، ترويسات الأمان، أمن سيبراني دفاعي، صابونة AI، المبرمج مرتضى.
+**بالعربي:** تحليل HAR، تنقيح الأسرار، فحص الخصوصية، كشف المتعقبات، تدقيق الكوكيز، ترويسات الأمان، أمن سيبراني دفاعي، صابونة AI، المطور مرتضى.
 
 ---
 
-<div align="center"><b>المبرمج مرتضى | Programmer Mortada</b> 🔴 صابونة AI</div>
+<div align="center"><b>المطور مرتضى | Developer Mortada</b> 🔴 صابونة AI</div>
